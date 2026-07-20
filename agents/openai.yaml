@@ -1,0 +1,7 @@
+interface:
+  display_name: "飞书评测集构建器"
+  short_description: "把需求文档整理成可执行评测集、打分表与飞书导入版本"
+  default_prompt: "Use $feishu-eval-set-builder to turn this PRD, Feishu doc, XMind, or workbook into executable single-turn and multi-turn evaluation sets with Feishu-ready outputs."
+
+policy:
+  allow_implicit_invocation: true
