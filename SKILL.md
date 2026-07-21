@@ -1,9 +1,9 @@
 ---
-name: feishu-eval-set-builder
+name: easy-eval-test-builder
 description: "Build executable evaluation sets and Feishu-ready workbooks from PRDs, Feishu docs, XMind mind maps, Markdown specs, and existing test sheets. Use when Codex needs to design or revise PM/test/ops evaluation cases, split mixed cases into atomic single-turn or scripted multi-turn tests, define practical field schemas, compare new requirements with old workbooks, generate Feishu import workbooks, preserve dropdown-friendly fields, or prepare Codex-executable scoring sheets."
 ---
 
-# Feishu Eval Set Builder
+# Easy Eval Test Builder
 
 ## Goal
 
