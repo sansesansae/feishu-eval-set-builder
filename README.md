@@ -1,6 +1,12 @@
+[English] | [简体中文](./README_CN.md)
+
+---
+
 # easy-eval-test-builder
 
 Turn PRDs, Feishu docs, XMind mind maps, Markdown notes, and historical test sheets into executable evaluation sets and Feishu-ready workbooks.
+
+## Overview
 
 This skill is built for product, QA, and ops workflows where a loose checklist is not enough. It helps teams create evaluation assets that can actually be reviewed, executed, scored, merged, imported into Feishu, and used for release decisions.
 
